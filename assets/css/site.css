@@ -10,3 +10,45 @@
 #contact{scroll-margin-top:100px}
 #how-it-works{scroll-margin-top:100px}
 @media(max-width:639px){.gallery-track{gap:12px}.gallery-slide{flex-basis:100%}.gallery-image{border-radius:18px}.gallery-slide figcaption{font-size:21px}.gallery-tools{gap:10px}}
+
+/* Editorial guides: full HTML content, no extra scripts or libraries. */
+.planning-page{max-width:1280px;margin:0 auto;padding:36px 40px 72px}
+.planning-page>section+section{margin-top:64px}
+.planning-page h1,.planning-page h2,.planning-page h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.12}
+.planning-page h1{font-size:clamp(36px,4.2vw,56px);margin-bottom:24px}
+.planning-page h2{font-size:clamp(30px,3vw,40px);margin-bottom:24px}
+.planning-page h3{font-size:28px;margin:20px 0 12px}
+.planning-page p{font-size:14px;line-height:1.8;color:#5e6d65}
+.planning-page p+p{margin-top:14px}
+.planning-page .planning-intro{font-size:18px;line-height:1.65;color:#1b3a2f;margin-bottom:20px}
+.planning-hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:64px}
+.planning-hero-photo img{width:100%;height:auto;max-height:430px;object-fit:cover;border-radius:160px 160px 24px 24px}
+.planning-hero-portrait img{width:100%;aspect-ratio:4/5;object-fit:contain;background:#e9e4d8}
+.planning-hero-photo figcaption{font-size:12px;line-height:1.6;color:#5e6d65;margin-top:12px}
+.planning-actions{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:28px}
+.planning-actions>a:first-child{padding:14px 22px;border-radius:999px;font-size:13px;display:inline-flex;gap:10px;align-items:center}
+.planning-text-link{font-size:13px;text-decoration:underline;text-underline-offset:4px;line-height:1.6}
+.planning-text-link .ui-icon{margin-left:4px}
+.planning-format-grid,.planning-team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.planning-format-photo{aspect-ratio:3/2;overflow:hidden;border-radius:24px;background:#e9e4d8}
+.planning-format-photo img{width:100%;height:100%;object-fit:cover}
+.planning-page .planning-card-lead{color:#1b3a2f;margin-bottom:8px}
+.planning-team-card{padding:28px;background:#faf8f4;border-radius:28px;box-shadow:0 12px 32px rgba(27,58,47,.04)}
+.planning-number{font-family:"Cormorant Garamond",Georgia,serif;font-size:32px;color:#87958d}
+.planning-team-card h3{margin-top:12px}
+.planning-team-card .planning-text-link{display:inline-block;margin-top:20px}
+.planning-page .planning-afterword{margin-top:24px}
+.planning-table table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.7;text-align:left}
+.planning-table th,.planning-table td{padding:18px 20px;vertical-align:top;border-bottom:1px solid #d3d6ce}
+.planning-table thead th{font-weight:500;background:#e9e4d8}
+.planning-table tbody th{width:26%;font-weight:500;color:#1b3a2f}
+.planning-table td{color:#5e6d65}
+.planning-note{padding:32px;background:#e9e4d8;border-radius:28px}
+.planning-note p a{color:#1b3a2f;text-decoration:underline;text-underline-offset:3px}
+.planning-faq details{border-top:1px solid #d3d6ce;padding:18px 0}
+.planning-faq summary{font-size:15px;font-weight:500;cursor:pointer;line-height:1.6;list-style-position:outside;margin-left:20px;padding-left:4px}
+.planning-faq details p{padding:16px 0 0 24px;max-width:850px}
+.planning-home-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin:-4px 0 24px;font-size:13px}
+.planning-home-links a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1023px){.planning-page{padding:32px 24px 64px}.planning-hero{gap:32px}}
+@media(max-width:639px){.planning-page{padding:28px 16px 56px}.planning-page>section+section{margin-top:44px}.planning-hero{grid-template-columns:1fr;gap:28px}.planning-hero-photo{max-width:400px}.planning-hero-photo img{max-height:360px}.planning-format-grid,.planning-team-grid{grid-template-columns:1fr;gap:28px}.planning-note,.planning-team-card{padding:24px}.planning-table th,.planning-table td{padding:14px 10px;font-size:12px}.planning-table tbody th{width:31%;overflow-wrap:break-word}.planning-actions{gap:16px}.planning-page .planning-intro{font-size:17px}}

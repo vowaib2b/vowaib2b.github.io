@@ -1,61 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vowaib2b.github.io/</loc>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/estate-garden-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/historic-mansion-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/garden-ceremony-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/reception-florals-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/old-money-garden-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/old-money-classic-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/old-money-celebration-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/old-money-sunset-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/old-money-waterfront-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/waterfront-ceremony-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/host-andrey-levin-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/host-mikhail-orlov-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/host-alexander-vetrov-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/catering-welcome-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/catering-canapes-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/catering-banquet-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/decor-sunlight-1400.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://vowaib2b.github.io/assets/images/decor-chandeliers-1400.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://vowaib2b.github.io/ai-podbor/</loc>
@@ -71,5 +17,11 @@
   </url>
   <url>
     <loc>https://vowaib2b.github.io/kontakty/</loc>
+  </url>
+  <url>
+    <loc>https://vowaib2b.github.io/svadebnye-ploshchadki/</loc>
+  </url>
+  <url>
+    <loc>https://vowaib2b.github.io/svadebnye-podryadchiki/</loc>
   </url>
 </urlset>
