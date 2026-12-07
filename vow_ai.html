@@ -1,0 +1,1802 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags (Optimized for GitHub Pages: https://vowaib2b.github.io/) -->
+    <title>VOW.AI — B2B-платформа для свадебных агентств Москвы и СПб | AI-подбор площадок и смет</title>
+    <meta name="description" content="VOW.AI — внутренний AI-ассистент свадебного продюсера в Москве и Санкт-Петербурге. Автоматический подбор свободных площадок и подрядчиков, прозрачная смета в 3 вариантах и готовое ТЗ за минуты.">
+    <meta name="keywords" content="свадебные агентства Москва, свадебные агентства СПб, подбор свадебной площадки, смета свадьбы онлайн, B2B платформа для ивент агентств, свадебные подрядчики, VOW.AI">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="VOW.AI">
+    <link rel="canonical" href="https://vowaib2b.github.io/">
+
+    <!-- Open Graph / Telegram / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="VOW.AI">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:url" content="https://vowaib2b.github.io/">
+    <meta property="og:title" content="VOW.AI — B2B-платформа для свадебных агентств Москвы и СПб">
+    <meta property="og:description" content="Внутренний ассистент свадебного продюсера: AI-подбор свободных площадок и подрядчиков, прозрачная смета в 3 вариантах и готовое ТЗ за минуты.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VOW.AI — B2B-платформа для свадебных агентств Москвы и СПб">
+    <meta name="twitter:description" content="Подбор свободных площадок и подрядчиков, прозрачная смета и ТЗ за минуты вместо недель.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Inline SVG Monogram Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231B3A2F'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='36' fill='%23F4F1EA'%3EV%3C/text%3E%3C/svg%3E">
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "VOW.AI",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://vowaib2b.github.io/",
+      "description": "B2B-платформа и внутренний AI-ассистент свадебного продюсера в Москве и Санкт-Петербурге. Подбор свободных площадок и подрядчиков, расчёт сметы в 3 вариантах и формирование ТЗ.",
+      "areaServed": [
+        { "@type": "City", "name": "Москва" },
+        { "@type": "City", "name": "Санкт-Петербург" }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Свадебные агентства, банкетные площадки и свадебные подрядчики"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Тариф Старт (для агентств)",
+          "description": "До 5 свадебных проектов в месяц, подбор площадок и базовый расчёт сметы",
+          "priceCurrency": "RUB",
+          "price": "0"
+        },
+        {
+          "@type": "Offer",
+          "name": "Тариф Оптимум (для агентств)",
+          "description": "До 20 свадебных проектов в месяц, 3 варианта сметы (Эконом / Оптимум / Премиум), сравнительные таблицы и ТЗ",
+          "priceCurrency": "RUB",
+          "price": "0"
+        },
+        {
+          "@type": "Offer",
+          "name": "Партнёрский кабинет (для площадок и подрядчиков)",
+          "description": "Размещение в базе VOW.AI, автоматический календарь занятости и аналитика спроса",
+          "priceCurrency": "RUB",
+          "price": "0"
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Google Fonts: Cormorant Garamond, Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            DEFAULT: '#1B3A2F',
+                            dark: '#132A22',
+                            light: '#244B3D',
+                            muted: '#2E5A4A'
+                        },
+                        cream: {
+                            DEFAULT: '#F4F1EA',
+                            dark: '#E9E4D8',
+                            card: '#FAF8F4'
+                        },
+                        sage: {
+                            DEFAULT: '#5E6D65',
+                            light: '#87958D',
+                            border: '#D3D6CE'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+                        display: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Old Money Cotton Paper Texture & Editorial Styling */
+        body {
+            background-color: #F4F1EA;
+            color: #1B3A2F;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Subtle organic cotton paper grain overlay */
+        .paper-texture {
+            background-color: #F7F5F0;
+            background-image:
+                radial-gradient(circle at 15% 12%, rgba(255, 255, 255, 0.72) 0%, rgba(247, 245, 240, 0) 48%),
+                linear-gradient(165deg, #F8F6F1 0%, #F2EFE7 55%, #EAE5DA 100%),
+                url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)' opacity='0.032'/%3E%3C/svg%3E");
+        }
+
+        /* Rich Old Money dark emerald gradient */
+        .luxury-forest-surface {
+            background-color: #1B3A2F;
+            background-image:
+                radial-gradient(circle at 82% 18%, rgba(46, 90, 74, 0.42) 0%, rgba(27, 58, 47, 0) 52%),
+                linear-gradient(145deg, #214538 0%, #1B3A2F 48%, #11261E 100%);
+        }
+
+        /* Elevated cream tile surface without hairline borders */
+        .luxury-ivory-tile {
+            background: linear-gradient(160deg, #FCFBF8 0%, #F4F1EA 100%);
+            box-shadow: 0 14px 34px -12px rgba(17, 38, 30, 0.08), 0 2px 8px rgba(17, 38, 30, 0.04);
+        }
+
+        /* Soft recessed well surface for controls & rows */
+        .luxury-well {
+            background: linear-gradient(180deg, #ECE7DC 0%, #F3EFE6 100%);
+            box-shadow: inset 0 1px 3px rgba(17, 38, 30, 0.06);
+        }
+
+        /* Primary authoritative CTA button gradient */
+        .luxury-btn-light {
+            background: linear-gradient(180deg, #FAF8F3 0%, #ECE6D8 100%);
+            box-shadow: 0 10px 24px -8px rgba(10, 24, 18, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+        }
+        .luxury-btn-light:hover {
+            background: linear-gradient(180deg, #FFFFFF 0%, #E5DEC9 100%);
+        }
+
+        .luxury-btn-dark {
+            background: linear-gradient(155deg, #254E3F 0%, #1B3A2F 55%, #12271F 100%);
+            box-shadow: 0 12px 26px -8px rgba(17, 38, 30, 0.36), inset 0 1px 0 rgba(247, 245, 240, 0.14);
+        }
+        .luxury-btn-dark:hover {
+            background: linear-gradient(155deg, #2B5948 0%, #1F4236 55%, #152E25 100%);
+        }
+
+        .brand-logo {
+            font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+            letter-spacing: 0.24em;
+            font-weight: 500;
+        }
+
+        /* Vintage editorial film tone for photos */
+        .editorial-photo {
+            filter: contrast(0.96) saturate(0.86) sepia(0.08);
+            transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+        }
+        .group:hover .editorial-photo {
+            transform: scale(1.04);
+            filter: contrast(1) saturate(0.92) sepia(0.04);
+        }
+
+        /* Custom Range Slider */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            height: 4px;
+            background: linear-gradient(90deg, #1B3A2F 0%, #C8CEC3 100%);
+            border-radius: 9999px;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            margin-top: -6px;
+            background: linear-gradient(145deg, #275243 0%, #142B22 100%);
+            height: 16px;
+            width: 16px;
+            border-radius: 9999px;
+            box-shadow: 0 0 0 3px #F7F5F0, 0 4px 10px rgba(17, 38, 30, 0.35);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+
+        /* Subtle fade transition */
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Botanical line art */
+        .botanical-svg {
+            pointer-events: none;
+            user-select: none;
+        }
+    </style>
+</head>
+<body class="paper-texture antialiased selection:bg-forest selection:text-cream">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="sticky top-0 z-40 luxury-forest-surface/95 backdrop-blur-md text-cream shadow-[0_10px_30px_rgba(14,31,24,0.18)] transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="brand-logo text-2xl sm:text-[30px] text-cream hover:opacity-90 transition flex items-baseline">
+                    VOW<span class="text-cream/80 mx-0.5">.</span>AI
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav aria-label="Основная навигация" class="hidden lg:flex items-center space-x-8 text-sm font-light tracking-wide text-cream/85">
+                    <a href="#simulator" class="hover:text-cream transition py-2">AI-подбор и смета</a>
+                    <a href="#how-it-works" class="hover:text-cream transition py-2">Как работает</a>
+                    <a href="#solutions" class="hover:text-cream transition py-2">Решения</a>
+                    <a href="#pricing" class="hover:text-cream transition py-2">Тарифы</a>
+                </nav>
+
+                <!-- Desktop CTAs -->
+                <div class="hidden md:flex items-center space-x-3.5">
+                    <a href="#simulator" class="px-5 py-2.5 text-sm font-normal text-cream bg-cream/10 hover:bg-cream/16 rounded-full transition">
+                        Попробовать подбор
+                    </a>
+                    <a href="#contact" onclick="presetForm('Свадебное агентство', 'Агентство / Оптимум')" class="px-6 py-2.5 text-sm font-medium luxury-btn-light text-forest rounded-full transition">
+                        Запросить демо
+                    </a>
+                </div>
+
+                <!-- Mobile Burger Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Открыть меню" class="lg:hidden p-2.5 rounded-full text-cream bg-cream/8 hover:bg-cream/15 transition">
+                    <svg id="burger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-forest-dark/98 px-4 pt-4 pb-6 space-y-3 shadow-inner">
+            <a href="#simulator" class="block px-4 py-2.5 rounded-2xl text-base text-cream/90 hover:bg-cream/10 mobile-link">AI-подбор и смета</a>
+            <a href="#how-it-works" class="block px-4 py-2.5 rounded-2xl text-base text-cream/90 hover:bg-cream/10 mobile-link">Как работает</a>
+            <a href="#solutions" class="block px-4 py-2.5 rounded-2xl text-base text-cream/90 hover:bg-cream/10 mobile-link">Решения</a>
+            <a href="#pricing" class="block px-4 py-2.5 rounded-2xl text-base text-cream/90 hover:bg-cream/10 mobile-link">Тарифы</a>
+            <div class="pt-3 flex flex-col gap-2.5">
+                <a href="#simulator" class="w-full text-center px-4 py-3 text-sm text-cream bg-cream/10 rounded-full mobile-link">
+                    Попробовать подбор
+                </a>
+                <a href="#contact" onclick="presetForm('Свадебное агентство', 'Агентство / Оптимум')" class="w-full text-center px-4 py-3 text-sm font-medium luxury-btn-light text-forest rounded-full mobile-link">
+                    Запросить демо
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION (OLD MONEY EDITORIAL) ==================== -->
+        <section class="relative luxury-forest-surface text-cream overflow-hidden pt-12 pb-20 sm:pt-16 sm:pb-24 lg:py-24">
+            <!-- Detailed Botanical Orchid Line Art (Top Left) -->
+            <svg class="botanical-svg absolute -top-8 -left-12 w-72 h-72 sm:w-[420px] sm:h-[420px] text-cream opacity-15" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.2">
+                <path d="M10,360 C80,280 140,220 230,150 C270,118 310,95 360,80" stroke-linecap="round"/>
+                <path d="M135,230 C120,185 85,175 65,205 C48,230 75,265 115,255" />
+                <path d="M135,230 C165,190 210,195 215,230 C220,262 180,280 145,260" />
+                <path d="M135,230 C110,265 115,310 148,315 C178,320 190,285 160,255" />
+                <ellipse cx="140" cy="242" rx="14" ry="18" />
+                <path d="M230,150 C215,105 180,95 160,125 C145,148 170,180 208,172" />
+                <path d="M230,150 C260,112 302,118 306,152 C310,182 272,198 238,178" />
+                <ellipse cx="234" cy="160" rx="12" ry="15" />
+                <path d="M295,105 C285,70 305,45 328,58 C348,68 338,100 305,105" />
+                <path d="M345,84 C342,58 362,42 378,54 C392,65 378,88 352,88" />
+            </svg>
+
+            <!-- Detailed Botanical Orchid Line Art (Bottom Right) -->
+            <svg class="botanical-svg absolute -bottom-14 -right-12 w-80 h-80 sm:w-[460px] sm:h-[460px] text-cream opacity-15 rotate-180" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.2">
+                <path d="M10,360 C80,280 140,220 230,150 C270,118 310,95 360,80" stroke-linecap="round"/>
+                <path d="M135,230 C120,185 85,175 65,205 C48,230 75,265 115,255" />
+                <path d="M135,230 C165,190 210,195 215,230 C220,262 180,280 145,260" />
+                <path d="M135,230 C110,265 115,310 148,315 C178,320 190,285 160,255" />
+                <ellipse cx="140" cy="242" rx="14" ry="18" />
+                <path d="M230,150 C215,105 180,95 160,125 C145,148 170,180 208,172" />
+                <path d="M230,150 C260,112 302,118 306,152 C310,182 272,198 238,178" />
+                <ellipse cx="234" cy="160" rx="12" ry="15" />
+                <path d="M295,105 C285,70 305,45 328,58 C348,68 338,100 305,105" />
+            </svg>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                    
+                    <!-- Left Editorial Copy (7 cols) -->
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-gradient-to-r from-cream/14 via-cream/8 to-transparent text-xs tracking-wider uppercase text-cream/90 mb-7 shadow-xs">
+                            <span class="w-1.5 h-1.5 rounded-full bg-cream"></span>
+                            B2B-платформа · Москва и Санкт-Петербург
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[58px] font-normal leading-[1.12] tracking-tight text-cream mb-6">
+                            Помогаем довести свадьбу до идеальной клятвы — без ошибок и стресса
+                        </h1>
+
+                        <p class="text-base sm:text-lg font-light leading-relaxed text-cream/80 max-w-xl mb-9">
+                            Внутренний AI-ассистент свадебного продюсера в Москве и СПб. За минуты собирает пул свободных площадок и подрядчиков и формирует прозрачную смету под бюджет пары.
+                        </p>
+
+                        <!-- 3 Key Facts -->
+                        <ul class="space-y-3.5 mb-10 text-sm sm:text-base text-cream/90 font-light">
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cream/15 flex items-center justify-center text-xs mt-0.5">✓</span>
+                                <span>AI-подбор локаций и команды за минуты вместо 2–4 недель ручного поиска</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cream/15 flex items-center justify-center text-xs mt-0.5">✓</span>
+                                <span>Готовая смета в трёх комплектациях «Эконом / Оптимум / Премиум» и ТЗ</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cream/15 flex items-center justify-center text-xs mt-0.5">✓</span>
+                                <span>Актуальная занятость дат и прозрачные цены без обзвонов и сверки таблиц</span>
+                            </li>
+                        </ul>
+
+                        <!-- Hero CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                            <a href="#simulator" class="inline-flex items-center justify-center px-7 py-4 text-sm sm:text-base font-medium luxury-btn-light text-forest rounded-full transition">
+                                Собрать смету онлайн
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                                </svg>
+                            </a>
+                            <a href="#contact" onclick="presetForm('Свадебное агентство', 'Агентство / Оптимум')" class="inline-flex items-center justify-center px-7 py-4 text-sm sm:text-base font-normal text-cream bg-gradient-to-b from-cream/15 to-cream/6 hover:from-cream/22 hover:to-cream/10 rounded-full shadow-md transition">
+                                Подключить агентство
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Overlapping Circular Vignette Collage (5 cols — Reference Slide 2 Style) -->
+                    <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                        <div class="relative w-[310px] h-[360px] sm:w-[410px] sm:h-[460px] select-none">
+                            <!-- Subtle decorative radial aura -->
+                            <div class="absolute -inset-4 rounded-full bg-radial from-cream/10 via-transparent to-transparent pointer-events-none"></div>
+
+                            <!-- Main Upper-Left Circle (Bridal details / heels & bouquet in vintage car) -->
+                            <div class="group absolute top-0 left-0 w-60 h-60 sm:w-80 sm:h-80 rounded-full p-2.5 bg-gradient-to-br from-forest-muted/60 via-forest to-forest-dark shadow-[0_24px_50px_rgba(10,24,18,0.5)] overflow-hidden">
+                                <div class="w-full h-full rounded-full overflow-hidden relative bg-forest-dark">
+                                    <img 
+                                        src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" 
+                                        alt="Эстетика свадебных деталей и флористики VOW.AI"
+                                        onerror="this.src='https://placehold.co/600x600/244B3D/F4F1EA?text=VOW.AI'"
+                                        class="w-full h-full object-cover editorial-photo"
+                                    >
+                                    <div class="absolute inset-0 bg-forest/15 mix-blend-multiply pointer-events-none"></div>
+                                </div>
+                            </div>
+
+                            <!-- Overlapping Lower-Right Circle (Vintage classic car & lace veil aesthetic) -->
+                            <div class="group absolute bottom-0 right-0 w-44 h-44 sm:w-56 sm:h-56 rounded-full p-2.5 bg-gradient-to-tl from-forest-muted/60 via-forest to-forest-dark shadow-[0_24px_50px_rgba(10,24,18,0.55)] overflow-hidden">
+                                <div class="w-full h-full rounded-full overflow-hidden relative bg-forest-dark">
+                                    <img 
+                                        src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80" 
+                                        alt="Классический свадебный автомобиль и кружевная фата"
+                                        onerror="this.src='https://placehold.co/500x500/132A22/F4F1EA?text=Old+Money'"
+                                        class="w-full h-full object-cover editorial-photo"
+                                    >
+                                    <div class="absolute inset-0 bg-forest/15 mix-blend-multiply pointer-events-none"></div>
+                                </div>
+                            </div>
+
+                            <!-- Editorial Caption Badge -->
+                            <div class="absolute bottom-6 left-2 sm:left-4 luxury-btn-light text-forest px-5 py-2.5 rounded-full shadow-lg text-[11px] sm:text-xs font-serif italic tracking-wide">
+                                «Подбор за часы вместо недель»
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EDITORIAL STANDARD STRIP (QUIET LUXURY VIGNETTES) ==================== -->
+        <section aria-label="Стандарты отбора VOW.AI" class="py-12 sm:py-16 bg-gradient-to-b from-cream-dark/55 to-transparent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
+                    <!-- Item 1 -->
+                    <div class="flex items-center gap-4 p-5 rounded-[26px] luxury-ivory-tile">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full p-1 bg-gradient-to-br from-forest-muted to-forest-dark flex-shrink-0 overflow-hidden shadow-md">
+                            <img 
+                                src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=300&q=80" 
+                                alt="Каллы и авторская флористика"
+                                onerror="this.src='https://placehold.co/200x200/1B3A2F/F4F1EA?text=01'"
+                                class="w-full h-full object-cover rounded-full editorial-photo"
+                            >
+                        </div>
+                        <div>
+                            <div class="font-serif text-lg sm:text-xl text-forest">Узкая ниша двух столиц</div>
+                            <p class="text-xs sm:text-sm text-sage mt-0.5 leading-relaxed">Только свадебные локации и проверенные команды Москвы и Санкт-Петербурга.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="flex items-center gap-4 p-5 rounded-[26px] luxury-ivory-tile">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full p-1 bg-gradient-to-br from-forest-muted to-forest-dark flex-shrink-0 overflow-hidden shadow-md">
+                            <img 
+                                src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=300&q=80" 
+                                alt="Обручальные кольца и клятвы на хлопковой бумаге"
+                                onerror="this.src='https://placehold.co/200x200/1B3A2F/F4F1EA?text=02'"
+                                class="w-full h-full object-cover rounded-full editorial-photo"
+                            >
+                        </div>
+                        <div>
+                            <div class="font-serif text-lg sm:text-xl text-forest">Прозрачная архитектура смет</div>
+                            <p class="text-xs sm:text-sm text-sage mt-0.5 leading-relaxed">Учитываем депозиты, пробковый сбор и сервис без скрытых переплат в 10–15%.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="flex items-center gap-4 p-5 rounded-[26px] luxury-ivory-tile">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full p-1 bg-gradient-to-br from-forest-muted to-forest-dark flex-shrink-0 overflow-hidden shadow-md">
+                            <img 
+                                src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=300&q=80" 
+                                alt="Загородная усадьба и классическая сервировка"
+                                onerror="this.src='https://placehold.co/200x200/1B3A2F/F4F1EA?text=03'"
+                                class="w-full h-full object-cover rounded-full editorial-photo"
+                            >
+                        </div>
+                        <div>
+                            <div class="font-serif text-lg sm:text-xl text-forest">Живой календарь дат</div>
+                            <p class="text-xs sm:text-sm text-sage mt-0.5 leading-relaxed">Сверка занятости усадеб, ресторанов и топ-подрядчиков до отправки КП паре.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== INTERACTIVE PRODUCT MOCKUP ==================== -->
+        <section id="simulator" class="py-16 sm:py-24 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <!-- Section Header -->
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.22em] text-sage font-medium block mb-2">Интерактивный прототип</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal text-forest">
+                            AI-ассистент продюсера в действии
+                        </h2>
+                    </div>
+                    <p class="text-sm sm:text-base text-sage max-w-md font-light">
+                        Задайте параметры брифа пары — система мгновенно соберёт свободных подрядчиков, рассчитает смету и подготовит документы.
+                    </p>
+                </div>
+
+                <!-- App Window Frame -->
+                <div class="luxury-ivory-tile rounded-[32px] shadow-[0_28px_70px_-18px_rgba(17,38,30,0.14)] overflow-hidden">
+                    <!-- App Top Bar -->
+                    <div class="luxury-forest-surface text-cream px-5 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <span class="brand-logo text-lg">VOW.AI</span>
+                            <span class="text-cream/30">|</span>
+                            <span class="text-xs sm:text-sm text-cream/80 font-light">Рабочее пространство продюсера</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-cream/90 bg-gradient-to-r from-cream/14 to-cream/6 px-4 py-1.5 rounded-full shadow-xs">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                            База площадок и подрядчиков: актуальна
+                        </div>
+                    </div>
+
+                    <!-- Main Workspace Grid -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12">
+                        
+                        <!-- LEFT COLUMN: BRIEF PARAMETERS -->
+                        <div class="lg:col-span-4 bg-gradient-to-b from-[#F3EFE6] to-[#EAE4D7] p-6 sm:p-8">
+                            <div class="flex items-center justify-between mb-6">
+                                <h3 class="font-serif text-2xl text-forest">1. Параметры брифа</h3>
+                                <span class="text-xs text-forest/80 luxury-ivory-tile px-3 py-1 rounded-full">Проект #204</span>
+                            </div>
+
+                            <div class="space-y-5">
+                                <!-- City Selector -->
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Город проведения</label>
+                                    <div class="grid grid-cols-2 gap-2 p-1.5 luxury-well rounded-2xl">
+                                        <button type="button" id="city-msk" onclick="setCity('msk')" class="py-2.5 px-3 text-sm font-medium rounded-xl luxury-btn-dark text-cream transition">
+                                            Москва
+                                        </button>
+                                        <button type="button" id="city-spb" onclick="setCity('spb')" class="py-2.5 px-3 text-sm font-medium rounded-xl text-forest hover:bg-cream-card/70 transition">
+                                            Санкт-Петербург
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Wedding Date -->
+                                <div>
+                                    <label for="brief-date" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Дата свадьбы</label>
+                                    <input type="date" id="brief-date" value="2026-07-18" onchange="updateSimulation(false)"
+                                        class="w-full px-4 py-3 luxury-ivory-tile rounded-2xl text-sm text-forest focus:outline-none focus:ring-2 focus:ring-forest/25 transition">
+                                </div>
+
+                                <!-- Guest Count Slider -->
+                                <div>
+                                    <div class="flex items-center justify-between mb-2">
+                                        <label for="brief-guests" class="text-xs uppercase tracking-wider text-sage font-medium">Количество гостей</label>
+                                        <span id="guests-display" class="text-sm font-semibold text-forest luxury-ivory-tile px-3 py-1 rounded-full">50 чел.</span>
+                                    </div>
+                                    <input type="range" id="brief-guests" min="20" max="150" step="5" value="50" oninput="handleGuestsInput(this.value)" class="w-full">
+                                    <div class="flex justify-between text-[11px] text-sage mt-1.5">
+                                        <span>20 (камерно)</span>
+                                        <span>80</span>
+                                        <span>150 (масштабно)</span>
+                                    </div>
+                                </div>
+
+                                <!-- Target Budget -->
+                                <div>
+                                    <label class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Целевой бюджет пары</label>
+                                    <div class="grid grid-cols-3 gap-2">
+                                        <button type="button" onclick="setBudgetPreset(1500000, 'econom')" data-budget="1500000" class="budget-btn py-2.5 px-2 text-xs sm:text-sm rounded-full luxury-ivory-tile text-forest hover:bg-cream transition">
+                                            1.5 млн ₽
+                                        </button>
+                                        <button type="button" onclick="setBudgetPreset(2500000, 'optimum')" data-budget="2500000" class="budget-btn py-2.5 px-2 text-xs sm:text-sm rounded-full luxury-btn-dark text-cream font-medium transition">
+                                            2.5 млн ₽
+                                        </button>
+                                        <button type="button" onclick="setBudgetPreset(4200000, 'premium')" data-budget="4200000" class="budget-btn py-2.5 px-2 text-xs sm:text-sm rounded-full luxury-ivory-tile text-forest hover:bg-cream transition">
+                                            4.2 млн ₽
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Venue Format & Style -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                                    <div>
+                                        <label for="brief-format" class="block text-xs uppercase tracking-wider text-sage font-medium mb-1.5">Формат площадки</label>
+                                        <select id="brief-format" onchange="updateSimulation(false)" class="w-full px-4 py-3 luxury-ivory-tile rounded-2xl text-sm text-forest focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                            <option value="estate">Загородная усадьба</option>
+                                            <option value="mansion">Исторический особняк</option>
+                                            <option value="restaurant">Панорамный ресторан</option>
+                                            <option value="loft">Лофт / арт-пространство</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="brief-style" class="block text-xs uppercase tracking-wider text-sage font-medium mb-1.5">Стилистика</label>
+                                        <select id="brief-style" onchange="updateSimulation(false)" class="w-full px-4 py-3 luxury-ivory-tile rounded-2xl text-sm text-forest focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                            <option value="classic">Old Money / классика</option>
+                                            <option value="minimal">Тихая роскошь / минимализм</option>
+                                            <option value="boho">Ботаника и природная эстетика</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- Generate Action Button -->
+                                <button type="button" id="generate-btn" onclick="updateSimulation(true)" class="w-full py-4 px-6 luxury-btn-dark text-cream text-sm font-medium rounded-full active:scale-[0.99] transition flex items-center justify-center gap-2 mt-2">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                    </svg>
+                                    <span>Подобрать команду и смету</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT COLUMN: GENERATED PROPOSAL & ESTIMATE -->
+                        <div class="lg:col-span-8 bg-gradient-to-br from-[#FCFBF8] via-[#F7F5F0] to-[#F0ECE2] p-6 sm:p-8 flex flex-col justify-between relative">
+                            <!-- Loading Overlay -->
+                            <div id="sim-loader" class="hidden absolute inset-0 bg-cream-card/90 backdrop-blur-xs z-20 flex flex-col items-center justify-center p-6 text-center rounded-[32px]">
+                                <div class="w-10 h-10 border-2 border-forest border-t-transparent rounded-full animate-spin mb-3"></div>
+                                <p class="font-serif text-xl text-forest">Подбираем свободные площадки и подрядчиков...</p>
+                                <p class="text-xs text-sage mt-1">Проверяем календари занятости и формируем 3 варианта сметы</p>
+                            </div>
+
+                            <div>
+                                <!-- Top Controls: Package Switcher + Total Sum -->
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6">
+                                    <div>
+                                        <span class="text-xs uppercase tracking-wider text-sage block mb-2">2. Вариант комплектации сметы</span>
+                                        <div class="inline-flex p-1.5 luxury-well rounded-full">
+                                            <button type="button" onclick="setTier('econom')" id="tier-econom" class="tier-tab px-5 py-2 text-xs sm:text-sm rounded-full text-forest hover:bg-cream-card/80 transition">
+                                                Эконом
+                                            </button>
+                                            <button type="button" onclick="setTier('optimum')" id="tier-optimum" class="tier-tab px-5 py-2 text-xs sm:text-sm rounded-full luxury-btn-dark text-cream font-medium transition">
+                                                Оптимум
+                                            </button>
+                                            <button type="button" onclick="setTier('premium')" id="tier-premium" class="tier-tab px-5 py-2 text-xs sm:text-sm rounded-full text-forest hover:bg-cream-card/80 transition">
+                                                Премиум
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="sm:text-right luxury-well sm:bg-none sm:shadow-none px-5 py-3.5 sm:p-0 rounded-3xl">
+                                        <div class="text-xs text-sage">Предварительная смета (<span id="summary-meta">Москва · 50 гостей</span>)</div>
+                                        <div id="total-estimate" class="font-serif text-3xl sm:text-4xl font-medium text-forest mt-0.5">
+                                            2 460 000 ₽
+                                        </div>
+                                        <div id="budget-status" class="text-xs text-emerald-800 font-medium mt-0.5">
+                                            ✓ В рамках целевого бюджета пары
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Matched Vendors List (Pre-rendered in DOM for SEO & instant load) -->
+                                <div id="vendors-container" class="mt-4 space-y-3.5">
+                                    <article class="p-5 sm:p-6 rounded-[24px] luxury-ivory-tile flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                        <div class="space-y-1">
+                                            <div class="flex flex-wrap items-center gap-2">
+                                                <span class="text-[11px] uppercase tracking-wider font-semibold text-sage">Площадка</span>
+                                                <span class="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] bg-forest/10 text-forest">✓ Свободно на 18 июля 2026</span>
+                                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] bg-forest text-cream font-medium">Партнёр</span>
+                                            </div>
+                                            <h4 class="font-serif text-xl text-forest">Усадьба «Архангельское Парк»</h4>
+                                            <p class="text-xs text-sage leading-relaxed">Историческая оранжерея и парк для выездной церемонии, 20 км от МКАД</p>
+                                        </div>
+                                        <div class="sm:text-right flex-shrink-0 pt-2 sm:pt-0">
+                                            <div class="font-medium text-base text-forest">450 000 ₽</div>
+                                            <div class="text-[11px] text-sage">включено в смету</div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Document Export Bar -->
+                            <div class="mt-8 pt-6">
+                                <div class="p-5 sm:p-6 rounded-[26px] luxury-well flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                    <div>
+                                        <span class="text-xs uppercase tracking-wider text-sage font-medium block">3. Готовые документы по проекту</span>
+                                        <p class="text-xs text-sage mt-0.5">Сформированы автоматически под выбранный пакет и дату</p>
+                                    </div>
+                                    <div class="flex flex-wrap gap-2.5">
+                                        <button type="button" onclick="openDocModal('estimate')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full luxury-btn-dark text-cream text-xs sm:text-sm font-medium transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                            </svg>
+                                            Смета (PDF/CSV)
+                                        </button>
+                                        <button type="button" onclick="openDocModal('compare')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full luxury-ivory-tile text-forest text-xs sm:text-sm font-medium hover:bg-cream transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                                            </svg>
+                                            Сравнительная таблица
+                                        </button>
+                                        <button type="button" onclick="openDocModal('tz')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full luxury-ivory-tile text-forest text-xs sm:text-sm font-medium hover:bg-cream transition">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                            </svg>
+                                            ТЗ для подрядчиков
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== HOW IT WORKS (4 STEPS) ==================== -->
+        <section id="how-it-works" class="py-16 sm:py-24 bg-gradient-to-b from-[#EFECE4]/70 via-[#F5F2EB]/60 to-transparent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="max-w-2xl mb-14">
+                    <span class="text-xs uppercase tracking-[0.22em] text-sage font-medium block mb-2">Процесс работы</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal text-forest">
+                        От брифа пары до готового КП — за один рабочий вечер
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+                    <!-- Step 1 -->
+                    <article class="p-8 rounded-[28px] luxury-ivory-tile flex flex-col justify-between">
+                        <div>
+                            <span class="font-serif text-4xl text-forest/30 block mb-5">01</span>
+                            <h3 class="font-serif text-2xl text-forest mb-3">Ввод параметров</h3>
+                            <p class="text-sm text-sage leading-relaxed">
+                                Указываете город (Москва или СПб), дату, число гостей, бюджет, формат площадки и пожелания по стилю свадьбы.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Step 2 -->
+                    <article class="p-8 rounded-[28px] luxury-ivory-tile flex flex-col justify-between">
+                        <div>
+                            <span class="font-serif text-4xl text-forest/30 block mb-5">02</span>
+                            <h3 class="font-serif text-2xl text-forest mb-3">AI-подбор по базе</h3>
+                            <p class="text-sm text-sage leading-relaxed">
+                                Система отбирает локации, ведущих, фотографов, декораторов и кейтеринг, которые свободны на дату и проходят по бюджету.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Step 3 -->
+                    <article class="p-8 rounded-[28px] luxury-ivory-tile flex flex-col justify-between">
+                        <div>
+                            <span class="font-serif text-4xl text-forest/30 block mb-5">03</span>
+                            <h3 class="font-serif text-2xl text-forest mb-3">3 варианта сметы</h3>
+                            <p class="text-sm text-sage leading-relaxed">
+                                Автоматически формируются расчёты «Эконом», «Оптимум» и «Премиум» с учётом депозитов, банкетного меню и комиссии.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Step 4 -->
+                    <article class="p-8 rounded-[28px] luxury-ivory-tile flex flex-col justify-between">
+                        <div>
+                            <span class="font-serif text-4xl text-forest/30 block mb-5">04</span>
+                            <h3 class="font-serif text-2xl text-forest mb-3">Выгрузка документов</h3>
+                            <p class="text-sm text-sage leading-relaxed">
+                                Скачиваете готовую смету для пары, сравнительную таблицу площадок и структурированное ТЗ для команды подрядчиков.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TARGET AUDIENCE SOLUTIONS ==================== -->
+        <section id="solutions" class="py-16 sm:py-24 relative overflow-hidden">
+            <!-- Subtle Botanical Orchid Accent -->
+            <svg class="botanical-svg absolute top-6 right-0 w-80 h-80 text-forest opacity-[0.06]" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M10,360 C80,280 140,220 230,150 C270,118 310,95 360,80" stroke-linecap="round"/>
+                <path d="M135,230 C120,185 85,175 65,205 C48,230 75,265 115,255" />
+                <path d="M135,230 C165,190 210,195 215,230 C220,262 180,280 145,260" />
+                <ellipse cx="140" cy="242" rx="14" ry="18" />
+            </svg>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.22em] text-sage font-medium block mb-2">Целевая аудитория</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal text-forest">
+                            Решения для агентств и партнёров рынка
+                        </h2>
+                    </div>
+
+                    <!-- Segment Switcher Tabs -->
+                    <div class="inline-flex p-1.5 luxury-well rounded-full self-start">
+                        <button type="button" id="tab-agencies" onclick="switchAudienceTab('agencies')" class="px-6 py-3 text-xs sm:text-sm font-medium rounded-full luxury-btn-dark text-cream transition">
+                            Свадебным агентствам (B2B)
+                        </button>
+                        <button type="button" id="tab-partners" onclick="switchAudienceTab('partners')" class="px-6 py-3 text-xs sm:text-sm font-medium rounded-full text-forest hover:bg-cream-card/70 transition">
+                            Площадкам и подрядчикам
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TAB 1: WEDDING AGENCIES -->
+                <div id="panel-agencies" class="fade-in grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                    <!-- Left Card: Pains -->
+                    <div class="lg:col-span-5 luxury-ivory-tile p-7 sm:p-9 rounded-[32px] flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-4 py-1.5 rounded-full luxury-well text-sage text-xs font-medium mb-5">
+                                Текущая рутина продюсера
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-[28px] text-forest mb-6 leading-snug">
+                                Почему подготовка КП затягивается на недели
+                            </h3>
+                            <ul class="space-y-4 text-sm sm:text-base text-forest/85">
+                                <li class="p-4 rounded-2xl bg-cream/65 flex items-start gap-3.5">
+                                    <span class="text-sage font-serif text-lg leading-none mt-0.5">—</span>
+                                    <div>
+                                        <strong class="font-medium text-forest">Ручной подбор съедает до 80% времени</strong>
+                                        <p class="text-sage text-sm mt-1">Десятки чатов в Telegram, разрозненные таблицы и обзвоны менеджеров ради уточнения свободных дат.</p>
+                                    </div>
+                                </li>
+                                <li class="p-4 rounded-2xl bg-cream/65 flex items-start gap-3.5">
+                                    <span class="text-sage font-serif text-lg leading-none mt-0.5">—</span>
+                                    <div>
+                                        <strong class="font-medium text-forest">Ошибки в сметах на 10–15% бюджета</strong>
+                                        <p class="text-sage text-sm mt-1">Несопоставимые прайсы, неучтённый пробковый сбор, сервисный процент и технические райдеры.</p>
+                                    </div>
+                                </li>
+                                <li class="p-4 rounded-2xl bg-cream/65 flex items-start gap-3.5">
+                                    <span class="text-sage font-serif text-lg leading-none mt-0.5">—</span>
+                                    <div>
+                                        <strong class="font-medium text-forest">Долгий цикл подготовки КП (2–4 недели)</strong>
+                                        <p class="text-sage text-sm mt-1">Низкая скорость реакции на первый запрос снижает шансы закрыть пару в договор.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right Card: VOW.AI Solution with Circular Aesthetic Vignette -->
+                    <div class="lg:col-span-7 luxury-forest-surface text-cream p-7 sm:p-9 rounded-[32px] shadow-[0_24px_55px_-16px_rgba(17,38,30,0.35)] flex flex-col justify-between relative overflow-hidden">
+                        <div class="relative z-10 flex flex-col sm:flex-row sm:items-start justify-between gap-6 mb-8">
+                            <div class="max-w-md">
+                                <span class="inline-block px-4 py-1.5 rounded-full bg-cream/12 text-cream text-xs font-medium mb-5">
+                                    Решение VOW.AI для агентств Москвы и СПб
+                                </span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-normal text-cream leading-snug">
+                                    Фокус на креативе и работе с парой вместо таблиц
+                                </h3>
+                            </div>
+
+                            <!-- Circular Old Money Portrait Vignette -->
+                            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1.5 bg-gradient-to-br from-cream/25 to-forest-dark flex-shrink-0 overflow-hidden shadow-lg">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=400&q=80" 
+                                    alt="Эстетика банкетного зала для свадебных агентств"
+                                    onerror="this.src='https://placehold.co/300x300/132A22/F4F1EA?text=VOW.AI'"
+                                    class="w-full h-full object-cover rounded-full editorial-photo"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="relative z-10 grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+                            <div class="p-5 rounded-3xl bg-gradient-to-b from-cream/12 to-cream/5 shadow-xs">
+                                <div class="font-serif text-2xl text-cream mb-1">За минуты</div>
+                                <p class="text-xs text-cream/80 leading-relaxed">AI-подбор релевантных локаций и подрядчиков по заданным параметрам</p>
+                            </div>
+                            <div class="p-5 rounded-3xl bg-gradient-to-b from-cream/12 to-cream/5 shadow-xs">
+                                <div class="font-serif text-2xl text-cream mb-1">За часы</div>
+                                <p class="text-xs text-cream/80 leading-relaxed">Готовый пакет документов: 3 варианта сметы, сравнение и ТЗ</p>
+                            </div>
+                            <div class="p-5 rounded-3xl bg-gradient-to-b from-cream/12 to-cream/5 shadow-xs">
+                                <div class="font-serif text-2xl text-cream mb-1">Рост доверия</div>
+                                <p class="text-xs text-cream/80 leading-relaxed">Прозрачные условия площадок и высокая конверсия из брифа в договор</p>
+                            </div>
+                        </div>
+
+                        <div class="relative z-10 pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <span class="text-sm text-cream/80">Подключите команду продюсеров к единой базе</span>
+                            <a href="#contact" onclick="presetForm('Свадебное агентство', 'Агентство / Оптимум')" class="inline-flex items-center justify-center px-7 py-3.5 luxury-btn-light text-forest text-sm font-medium rounded-full transition">
+                                Подключить агентство
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: VENUES & VENDORS (PARTNERS) -->
+                <div id="panel-partners" class="hidden fade-in grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                    <!-- Left Card: Pains -->
+                    <div class="lg:col-span-5 luxury-ivory-tile p-7 sm:p-9 rounded-[32px] flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-4 py-1.5 rounded-full luxury-well text-sage text-xs font-medium mb-5">
+                                Сложности площадок и подрядчиков
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-[28px] text-forest mb-6 leading-snug">
+                                Почему качественные локации теряют заказы агентств
+                            </h3>
+                            <ul class="space-y-4 text-sm sm:text-base text-forest/85">
+                                <li class="p-4 rounded-2xl bg-cream/65 flex items-start gap-3.5">
+                                    <span class="text-sage font-serif text-lg leading-none mt-0.5">—</span>
+                                    <div>
+                                        <strong class="font-medium text-forest">Нестабильный поток B2B-запросов</strong>
+                                        <p class="text-sage text-sm mt-1">Заказы зависят от личных знакомств с конкретными организаторами и сезонных колебаний.</p>
+                                    </div>
+                                </li>
+                                <li class="p-4 rounded-2xl bg-cream/65 flex items-start gap-3.5">
+                                    <span class="text-sage font-serif text-lg leading-none mt-0.5">—</span>
+                                    <div>
+                                        <strong class="font-medium text-forest">Сложность обновления цен и занятых дат</strong>
+                                        <p class="text-sage text-sm mt-1">Продюсеры отказываются от площадки, если не могут быстро получить актуальный прайс и статус даты.</p>
+                                    </div>
+                                </li>
+                                <li class="p-4 rounded-2xl bg-cream/65 flex items-start gap-3.5">
+                                    <span class="text-sage font-serif text-lg leading-none mt-0.5">—</span>
+                                    <div>
+                                        <strong class="font-medium text-forest">Нет прозрачной аналитики спроса</strong>
+                                        <p class="text-sage text-sm mt-1">Непонятно, под какие бюджеты и форматы свадеб агентства ищут подрядчиков прямо сейчас.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right Card: VOW.AI Solution with Circular Aesthetic Vignette -->
+                    <div class="lg:col-span-7 luxury-forest-surface text-cream p-7 sm:p-9 rounded-[32px] shadow-[0_24px_55px_-16px_rgba(17,38,30,0.35)] flex flex-col justify-between relative overflow-hidden">
+                        <div class="relative z-10 flex flex-col sm:flex-row sm:items-start justify-between gap-6 mb-8">
+                            <div class="max-w-md">
+                                <span class="inline-block px-4 py-1.5 rounded-full bg-cream/12 text-cream text-xs font-medium mb-5">
+                                    Решение VOW.AI для партнёров
+                                </span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-normal text-cream leading-snug">
+                                    Прямой канал целевых свадебных запросов от агентств
+                                </h3>
+                            </div>
+
+                            <!-- Circular Old Money Vignette -->
+                            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1.5 bg-gradient-to-br from-cream/25 to-forest-dark flex-shrink-0 overflow-hidden shadow-lg">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=400&q=80" 
+                                    alt="Свадебная церемония в усадьбе"
+                                    onerror="this.src='https://placehold.co/300x300/132A22/F4F1EA?text=Partner'"
+                                    class="w-full h-full object-cover rounded-full editorial-photo"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="relative z-10 grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+                            <div class="p-5 rounded-3xl bg-gradient-to-b from-cream/12 to-cream/5 shadow-xs">
+                                <div class="font-serif text-xl text-cream mb-1.5">Календарь дат</div>
+                                <p class="text-xs text-cream/80 leading-relaxed">Автоматический календарь занятости и единый прайс без лишних созвонов</p>
+                            </div>
+                            <div class="p-5 rounded-3xl bg-gradient-to-b from-cream/12 to-cream/5 shadow-xs">
+                                <div class="font-serif text-xl text-cream mb-1.5">Продвижение</div>
+                                <p class="text-xs text-cream/80 leading-relaxed">Приоритетный показ карточки в подборках под целевой бюджет и формат</p>
+                            </div>
+                            <div class="p-5 rounded-3xl bg-gradient-to-b from-cream/12 to-cream/5 shadow-xs">
+                                <div class="font-serif text-xl text-cream mb-1.5">Аналитика</div>
+                                <p class="text-xs text-cream/80 leading-relaxed">Статистика и отчёты по просмотрам и добавлениям в сметы агентств</p>
+                            </div>
+                        </div>
+
+                        <div class="relative z-10 pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <span class="text-sm text-cream/80">Разместите площадку или услуги в каталоге VOW.AI</span>
+                            <a href="#contact" onclick="presetForm('Площадка или подрядчик', 'Партнёрский кабинет')" class="inline-flex items-center justify-center px-7 py-3.5 luxury-btn-light text-forest text-sm font-medium rounded-full transition">
+                                Стать партнёром
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PRICING & PLANS ==================== -->
+        <section id="pricing" class="py-16 sm:py-24 bg-gradient-to-b from-[#EFECE4]/75 to-[#F4F1EA]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+                <div class="max-w-2xl mb-14">
+                    <span class="text-xs uppercase tracking-[0.22em] text-sage font-medium block mb-2">Тарифы и подключение</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal text-forest">
+                        Форматы работы с платформой
+                    </h2>
+                    <p class="text-sm sm:text-base text-sage mt-3 font-light">
+                        Прозрачная подписка для свадебных агентств и кабинет партнёра для площадок и подрядчиков Москвы и СПб.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+                    <!-- Plan 1: Start -->
+                    <article class="p-8 rounded-[30px] luxury-ivory-tile flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs uppercase tracking-wider text-sage font-medium mb-2">Для агентств</div>
+                            <h3 class="font-serif text-2xl text-forest mb-2">Старт</h3>
+                            <p class="text-xs text-sage mb-6">Для небольших агентств и независимых свадебных организаторов.</p>
+                            
+                            <div class="font-serif text-2xl text-forest mb-6 pb-5 luxury-well px-4 py-3 rounded-2xl">
+                                до 5 проектов <span class="font-sans text-xs text-sage font-normal">/ мес</span>
+                            </div>
+
+                            <ul class="space-y-3 text-sm text-forest/85 mb-8">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Подбор площадок и подрядчиков Москвы и СПб</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Актуальный календарь занятости</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Базовый расчёт предварительной сметы</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button type="button" onclick="selectPlanAndScroll('Свадебное агентство', 'Старт')" class="w-full py-3.5 px-5 rounded-full luxury-btn-dark text-cream text-sm font-medium transition">
+                            Оставить заявку
+                        </button>
+                    </article>
+
+                    <!-- Plan 2: Optimum (Highlighted) -->
+                    <article class="p-8 rounded-[30px] luxury-forest-surface text-cream shadow-[0_24px_55px_-16px_rgba(17,38,30,0.4)] flex flex-col justify-between relative">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs uppercase tracking-wider text-cream/70 font-medium">Для агентств</span>
+                                <span class="px-3 py-1 text-[11px] luxury-btn-light text-forest font-medium rounded-full">Рекомендуем</span>
+                            </div>
+                            <h3 class="font-serif text-2xl text-cream mb-2">Оптимум</h3>
+                            <p class="text-xs text-cream/75 mb-6">Полный цикл подготовки КП и смет для действующих агентств.</p>
+                            
+                            <div class="font-serif text-2xl text-cream mb-6 pb-5 bg-cream/10 px-4 py-3 rounded-2xl">
+                                до 20 проектов <span class="font-sans text-xs text-cream/70 font-normal">/ мес</span>
+                            </div>
+
+                            <ul class="space-y-3 text-sm text-cream/90 mb-8">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-cream">✓</span>
+                                    <span>Всё из тарифа «Старт»</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-cream">✓</span>
+                                    <span>3 варианта сметы: Эконом / Оптимум / Премиум</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-cream">✓</span>
+                                    <span>Генерация сравнительных таблиц и ТЗ для команды</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-cream">✓</span>
+                                    <span>Экспорт документов в CSV и текстовый формат</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button type="button" onclick="selectPlanAndScroll('Свадебное агентство', 'Агентство / Оптимум')" class="w-full py-3.5 px-5 rounded-full luxury-btn-light text-forest text-sm font-medium transition">
+                            Оставить заявку
+                        </button>
+                    </article>
+
+                    <!-- Plan 3: Unlimited -->
+                    <article class="p-8 rounded-[30px] luxury-ivory-tile flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs uppercase tracking-wider text-sage font-medium mb-2">Для агентств</div>
+                            <h3 class="font-serif text-2xl text-forest mb-2">Безлимит</h3>
+                            <p class="text-xs text-sage mb-6">Для крупных агентств с несколькими продюсерскими группами.</p>
+                            
+                            <div class="font-serif text-2xl text-forest mb-6 pb-5 luxury-well px-4 py-3 rounded-2xl">
+                                Без лимита <span class="font-sans text-xs text-sage font-normal">проектов</span>
+                            </div>
+
+                            <ul class="space-y-3 text-sm text-forest/85 mb-8">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Неограниченное число свадебных смет</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Командный доступ для всех продюсеров</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Выделенный аккаунт-менеджер и онбординг</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button type="button" onclick="selectPlanAndScroll('Свадебное агентство', 'Безлимит')" class="w-full py-3.5 px-5 rounded-full luxury-btn-dark text-cream text-sm font-medium transition">
+                            Оставить заявку
+                        </button>
+                    </article>
+
+                    <!-- Plan 4: Partners -->
+                    <article class="p-8 rounded-[30px] bg-gradient-to-b from-[#FCFBF8] to-[#EAE5D9] shadow-[0_16px_38px_-14px_rgba(27,58,47,0.14)] flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs uppercase tracking-wider text-sage font-medium mb-2">Для площадок и подрядчиков</div>
+                            <h3 class="font-serif text-2xl text-forest mb-2">Партнёр</h3>
+                            <p class="text-xs text-sage mb-6">Для загородных усадеб, ресторанов, ведущих, фотографов и декораторов.</p>
+                            
+                            <div class="font-serif text-2xl text-forest mb-6 pb-5 luxury-well px-4 py-3 rounded-2xl">
+                                База + Promo <span class="font-sans text-xs text-sage font-normal">опции</span>
+                            </div>
+
+                            <ul class="space-y-3 text-sm text-forest/85 mb-8">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Бесплатное размещение карточки в базе</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Управление календарём занятости и ценами</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Приоритетное продвижение в подборках агентств</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="text-forest font-medium">✓</span>
+                                    <span>Отчёты и аналитика спроса по запросам</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button type="button" onclick="selectPlanAndScroll('Площадка или подрядчик', 'Партнёрский кабинет')" class="w-full py-3.5 px-5 rounded-full luxury-btn-dark text-cream text-sm font-medium transition">
+                            Оставить заявку
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== APPLICATION FORM & CONTACTS ==================== -->
+        <section id="contact" class="py-16 sm:py-24 luxury-forest-surface text-cream relative overflow-hidden">
+            <!-- Botanical Orchid Line Art -->
+            <svg class="botanical-svg absolute -bottom-16 -left-16 w-80 h-80 text-cream opacity-12" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M10,360 C80,280 140,220 230,150 C270,118 310,95 360,80" stroke-linecap="round"/>
+                <path d="M135,230 C120,185 85,175 65,205 C48,230 75,265 115,255" />
+                <path d="M135,230 C165,190 210,195 215,230 C220,262 180,280 145,260" />
+                <ellipse cx="140" cy="242" rx="14" ry="18" />
+            </svg>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <!-- Left Info -->
+                    <div class="lg:col-span-5">
+                        <span class="text-xs uppercase tracking-[0.22em] text-cream/65 font-medium block mb-3">Подключение</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal text-cream mb-5 leading-tight">
+                            Запросите доступ к платформе VOW.AI
+                        </h2>
+                        <p class="text-sm sm:text-base text-cream/80 font-light leading-relaxed mb-8">
+                            Проведём 15-минутное демо на примере вашего реального брифа или подключим вашу площадку в базу проверенных партнёров Москвы и Санкт-Петербурга.
+                        </p>
+
+                        <div class="space-y-4 text-sm text-cream/85 border-t border-cream/15 pt-6">
+                            <div class="flex items-center gap-3">
+                                <span class="text-cream/60 w-24">Города:</span>
+                                <span>Москва и Санкт-Петербург</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-cream/60 w-24">Telegram:</span>
+                                <a href="#contact" class="underline decoration-cream/40 hover:decoration-cream">@vowai_b2b</a>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-cream/60 w-24">Почта:</span>
+                                <a href="mailto:hello@vow-ai.ru" class="underline decoration-cream/40 hover:decoration-cream">hello@vow-ai.ru</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Form Card -->
+                    <div class="lg:col-span-7 paper-texture text-forest p-6 sm:p-10 rounded-[32px] shadow-[0_28px_65px_-16px_rgba(8,20,15,0.55)]">
+                        <form id="lead-form" onsubmit="handleLeadSubmit(event)" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Role -->
+                                <div>
+                                    <label for="form-role" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Ваша роль</label>
+                                    <select id="form-role" required class="w-full px-4 py-3.5 luxury-ivory-tile rounded-2xl text-sm text-forest focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                        <option value="Свадебное агентство">Свадебное агентство</option>
+                                        <option value="Площадка или подрядчик">Площадка или подрядчик</option>
+                                    </select>
+                                </div>
+
+                                <!-- Selected Plan -->
+                                <div>
+                                    <label for="form-plan" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Выбранный тариф</label>
+                                    <select id="form-plan" class="w-full px-4 py-3.5 luxury-ivory-tile rounded-2xl text-sm text-forest focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                        <option value="Агентство / Оптимум">Агентство — Оптимум</option>
+                                        <option value="Старт">Агентство — Старт</option>
+                                        <option value="Безлимит">Агентство — Безлимит</option>
+                                        <option value="Партнёрский кабинет">Партнёрский кабинет (площадка/подрядчик)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Name -->
+                                <div>
+                                    <label for="form-name" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Имя</label>
+                                    <input type="text" id="form-name" required placeholder="Анна Смирнова" class="w-full px-4 py-3.5 luxury-ivory-tile rounded-2xl text-sm text-forest placeholder:text-sage/60 focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                </div>
+
+                                <!-- Company -->
+                                <div>
+                                    <label for="form-company" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Название агентства / площадки</label>
+                                    <input type="text" id="form-company" required placeholder="Например, Bureau Blanc" class="w-full px-4 py-3.5 luxury-ivory-tile rounded-2xl text-sm text-forest placeholder:text-sage/60 focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- City -->
+                                <div>
+                                    <label for="form-city" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Город</label>
+                                    <select id="form-city" class="w-full px-4 py-3.5 luxury-ivory-tile rounded-2xl text-sm text-forest focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                        <option value="Москва">Москва</option>
+                                        <option value="Санкт-Петербург">Санкт-Петербург</option>
+                                    </select>
+                                </div>
+
+                                <!-- Contact -->
+                                <div>
+                                    <label for="form-contact" class="block text-xs uppercase tracking-wider text-sage font-medium mb-2">Telegram или телефон</label>
+                                    <input type="text" id="form-contact" required placeholder="@username или +7 (999) 000-00-00" class="w-full px-4 py-3.5 luxury-ivory-tile rounded-2xl text-sm text-forest placeholder:text-sage/60 focus:outline-none focus:ring-2 focus:ring-forest/25">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 px-7 luxury-btn-dark text-cream text-sm sm:text-base font-medium rounded-full transition">
+                                Отправить заявку
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Message Box (Hidden by default) -->
+                        <div id="form-success" class="hidden py-8 text-center fade-in">
+                            <div class="w-12 h-12 rounded-full luxury-btn-dark text-cream flex items-center justify-center mx-auto mb-4 text-lg">
+                                ✓
+                            </div>
+                            <h3 class="font-serif text-2xl text-forest mb-2">Заявка принята</h3>
+                            <p class="text-sm text-sage max-w-md mx-auto mb-6">
+                                Спасибо! Аккаунт-менеджер VOW.AI свяжется с вами в течение дня, чтобы согласовать удобное время демонстрации.
+                            </p>
+                            <button type="button" onclick="resetLeadForm()" class="px-6 py-3 text-xs font-medium luxury-btn-dark text-cream rounded-full transition">
+                                Отправить ещё одну заявку
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gradient-to-b from-[#132921] to-[#0C1B15] text-cream/75 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div>
+                    <a href="#" class="brand-logo text-2xl text-cream block mb-1.5">VOW.AI</a>
+                    <p class="text-xs text-cream/60">Подбор площадок и подрядчиков для свадьбы — за часы, а не недели.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-6 text-xs sm:text-sm">
+                    <a href="#simulator" class="hover:text-cream transition">AI-подбор и смета</a>
+                    <a href="#how-it-works" class="hover:text-cream transition">Как работает</a>
+                    <a href="#solutions" class="hover:text-cream transition">Решения</a>
+                    <a href="#pricing" class="hover:text-cream transition">Тарифы</a>
+                </div>
+
+                <div class="text-xs text-cream/55">
+                    © 2026 VOW.AI · Москва и Санкт-Петербург
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== DOCUMENT PREVIEW & DOWNLOAD MODAL ==================== -->
+    <div id="doc-modal" class="hidden fixed inset-0 z-50 bg-forest-dark/75 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6" onclick="closeDocModal(event)">
+        <div class="luxury-ivory-tile rounded-[32px] max-w-3xl w-full max-h-[88vh] flex flex-col shadow-[0_32px_80px_rgba(8,20,15,0.5)] overflow-hidden fade-in" onclick="event.stopPropagation()">
+            <!-- Modal Header -->
+            <div class="luxury-forest-surface text-cream px-6 py-4 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] uppercase tracking-widest text-cream/65 block">Сформировано VOW.AI</span>
+                    <h3 id="modal-doc-title" class="font-serif text-lg sm:text-xl text-cream">Предварительная смета проекта</h3>
+                </div>
+                <button type="button" onclick="closeDocModal()" aria-label="Закрыть окно" class="p-2 rounded-full text-cream/80 hover:text-cream bg-cream/8 hover:bg-cream/15 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div id="modal-doc-body" class="p-6 sm:p-8 overflow-y-auto text-sm text-forest space-y-5">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="px-6 py-4 luxury-well flex flex-wrap items-center justify-between gap-3">
+                <span id="copy-toast" class="text-xs text-emerald-800 font-medium opacity-0 transition-opacity">
+                    ✓ Готово! Документ сохранён / скопирован
+                </span>
+                <div class="flex flex-wrap items-center gap-2.5 ml-auto">
+                    <button type="button" onclick="downloadDocFile()" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full luxury-btn-dark text-cream text-xs sm:text-sm font-medium transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                        </svg>
+                        Скачать файл
+                    </button>
+                    <button type="button" onclick="copyDocText()" class="px-5 py-2.5 rounded-full luxury-ivory-tile text-forest text-xs sm:text-sm font-medium hover:bg-cream transition">
+                        Скопировать текст
+                    </button>
+                    <button type="button" onclick="closeDocModal()" class="px-5 py-2.5 rounded-full bg-cream-card/90 hover:bg-cream text-forest text-xs sm:text-sm font-medium transition">
+                        Закрыть
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // --- 1. STATE & MOCK DATABASE ---
+        const state = {
+            city: 'msk', // 'msk' | 'spb'
+            guests: 50,
+            targetBudget: 2500000,
+            tier: 'optimum', // 'econom' | 'optimum' | 'premium'
+            date: '2026-07-18',
+            format: 'estate',
+            style: 'classic'
+        };
+
+        const mockDatabase = {
+            msk: {
+                cityName: 'Москва',
+                econom: {
+                    venue: { name: 'Загородный клуб «Лесной берег»', desc: 'Закрытая веранда у воды, 35 км от МКАД, аренда без пробкового сбора', base: 220000, perGuest: 0, partner: false },
+                    catering: { name: 'Банкетная служба площадки', desc: 'Авторское банкетное меню, welcome-фуршет и обслуживание (5 800 ₽/чел)', base: 0, perGuest: 5800, partner: false },
+                    host: { name: 'Арсений Громов', desc: 'Интеллигентный ведущий с опытом 7 лет, DJ и комплект звука включены', base: 130000, perGuest: 0, partner: false },
+                    photo: { name: 'Екатерина Воронцова', desc: 'Репортажная и портретная съёмка (10 часов), анонс 50 кадров через 3 дня', base: 110000, perGuest: 0, partner: false },
+                    decor: { name: 'Студия «Белый сад»', desc: 'Оформление зоны церемонии, президиума и композиции на столы гостей', base: 240000, perGuest: 1800, partner: true }
+                },
+                optimum: {
+                    venue: { name: 'Усадьба «Архангельское Парк»', desc: 'Историческая оранжерея и парк для выездной церемонии, 20 км от МКАД', base: 450000, perGuest: 0, partner: true },
+                    catering: { name: 'Maison Dellos Catering', desc: 'Гастрономический ужин, авторские коктейли и сервировка премиум-класса', base: 80000, perGuest: 8500, partner: false },
+                    host: { name: 'Максим Соколовский', desc: 'Топ-ведущий свадебных событий, индивидуальный сценарий, звукорежиссёр', base: 220000, perGuest: 0, partner: false },
+                    photo: { name: 'Дуэт Light & Frame', desc: 'Фотограф + видеограф на полный день, тизер для показа на банкете', base: 260000, perGuest: 0, partner: false },
+                    decor: { name: 'Декор-бюро «Атмосфера»', desc: 'Архитектурная арка церемонии, живая флористика, свет и текстиль', base: 520000, perGuest: 3200, partner: false }
+                },
+                premium: {
+                    venue: { name: 'Вилла «Ротонда» (Barvikha)', desc: 'Закрытая резиденция с террасой, вертолётной площадкой и номерами для сборов', base: 950000, perGuest: 0, partner: true },
+                    catering: { name: 'La Maree / Fine Dining', desc: 'Сет-меню от шефа, устричный бар, сомелье и кастомный многоярусный торт', base: 180000, perGuest: 13500, partner: false },
+                    host: { name: 'Илья Белозеров', desc: 'Медийный ведущий + кавер-группа 6 человек и режиссура вечера', base: 480000, perGuest: 0, partner: false },
+                    photo: { name: 'Агентство VOGUE Wedding Crew', desc: '2 фотографа, 3 видеографа, съёмка на плёнку и SDE-ролик в день свадьбы', base: 540000, perGuest: 0, partner: false },
+                    decor: { name: 'Мастерская Ксении Орловой', desc: 'Индивидуальная сценография, подвесные инсталляции и живые орхидеи', base: 1150000, perGuest: 5500, partner: false }
+                }
+            },
+            spb: {
+                cityName: 'Санкт-Петербург',
+                econom: {
+                    venue: { name: 'Павильон «Елагин Остров»', desc: 'Светлый шатёр в парковой зоне с пирсом для церемонии у воды', base: 190000, perGuest: 0, partner: false },
+                    catering: { name: 'Nordic Event Catering', desc: 'Северная кухня, фуршет и банкетное обслуживание (5 400 ₽/чел)', base: 0, perGuest: 5400, partner: false },
+                    host: { name: 'Дмитрий Ветров', desc: 'Современный петербургский ведущий, интерактивы без шаблонов, DJ', base: 115000, perGuest: 0, partner: false },
+                    photo: { name: 'Алина Мельникова', desc: 'Естественный свет и живые эмоции (10 часов), серия в авторской цветокоррекции', base: 95000, perGuest: 0, partner: false },
+                    decor: { name: 'Флористика «Нева Блум»', desc: 'Лаконичная арка, букет невесты и цветочные дорожки на столы', base: 210000, perGuest: 1600, partner: true }
+                },
+                optimum: {
+                    venue: { name: 'Особняк на Английской набережной', desc: 'Парадные залы с лепниной, внутренний дворик для коктейля и церемонии', base: 420000, perGuest: 0, partner: true },
+                    catering: { name: 'Ginza Project Catering', desc: 'Изысканный банкет, авторский бар и безупречный сервис официантов', base: 70000, perGuest: 8200, partner: false },
+                    host: { name: 'Кирилл Романов', desc: 'Ведущий камерных и масштабных торжеств, работа в паре со звукорежиссёром', base: 200000, perGuest: 0, partner: false },
+                    photo: { name: 'Студия «Северная Пальмира»', desc: 'Фотограф + видеограф, съёмка с дрона и передача материала за 14 дней', base: 240000, perGuest: 0, partner: false },
+                    decor: { name: 'Студия «Эстетика СПб»', desc: 'Комплексная концепция: флористика, архитектурная подсветка зала, полиграфия', base: 480000, perGuest: 3000, partner: false }
+                },
+                premium: {
+                    venue: { name: 'Летний дворец (Петергоф)', desc: 'Резиденция с регулярным парком, фонтанами и полным закрытием территории', base: 890000, perGuest: 0, partner: true },
+                    catering: { name: 'Ресторанный дом «Империя»', desc: 'Авторская гастрономия, дегустационный сет, элитный бар и кондитерское шоу', base: 160000, perGuest: 12800, partner: false },
+                    host: { name: 'Александр Вольский', desc: 'Ведущий уровня премиум + струнный квартет и кавер-бэнд', base: 430000, perGuest: 0, partner: false },
+                    photo: { name: 'Fine Art Production SPb', desc: 'Команда из 4 специалистов, художественное кино и фотокнига ручной работы', base: 490000, perGuest: 0, partner: false },
+                    decor: { name: 'Декор-дом «Александрия»', desc: 'Масштабные декорации, тысячи живых цветов и сценический свет', base: 1050000, perGuest: 5000, partner: false }
+                }
+            }
+        };
+
+        const formatLabels = {
+            estate: 'Загородная усадьба',
+            mansion: 'Исторический особняк',
+            restaurant: 'Панорамный ресторан',
+            loft: 'Лофт / арт-пространство'
+        };
+
+        const styleLabels = {
+            classic: 'Old Money / классика',
+            minimal: 'Тихая роскошь / минимализм',
+            boho: 'Ботаника и природная эстетика'
+        };
+
+        const tierLabels = {
+            econom: 'Эконом',
+            optimum: 'Оптимум',
+            premium: 'Премиум'
+        };
+
+        // --- 2. HELPER FUNCTIONS ---
+        function formatRub(num) {
+            return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽';
+        }
+
+        function formatDateRu(isoDate) {
+            if (!isoDate) return '18 июля 2026';
+            const parts = isoDate.split('-');
+            if (parts.length !== 3) return isoDate;
+            const months = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+            return `${parseInt(parts[2], 10)} ${months[parseInt(parts[1], 10) - 1]} ${parts[0]}`;
+        }
+
+        function calculateProposal() {
+            const cityData = mockDatabase[state.city];
+            const tierData = cityData[state.tier];
+            const g = state.guests;
+
+            const categories = [
+                { key: 'venue', label: 'Площадка' },
+                { key: 'catering', label: 'Кейтеринг и банкет' },
+                { key: 'host', label: 'Ведущий и звук' },
+                { key: 'photo', label: 'Фото и видео' },
+                { key: 'decor', label: 'Декор и флористика' }
+            ];
+
+            let subtotal = 0;
+            const items = categories.map(cat => {
+                const raw = tierData[cat.key];
+                const cost = raw.base + (raw.perGuest * g);
+                subtotal += cost;
+                return {
+                    category: cat.label,
+                    name: raw.name,
+                    desc: raw.desc,
+                    cost: cost,
+                    partner: raw.partner
+                };
+            });
+
+            // 10% agency coordination & reserve
+            const agencyFee = Math.round(subtotal * 0.1);
+            const total = subtotal + agencyFee;
+
+            return {
+                cityName: cityData.cityName,
+                items,
+                subtotal,
+                agencyFee,
+                total
+            };
+        }
+
+        // --- 3. SIMULATOR UI CONTROLLERS ---
+        function setCity(city) {
+            state.city = city;
+            const btnMsk = document.getElementById('city-msk');
+            const btnSpb = document.getElementById('city-spb');
+
+            if (city === 'msk') {
+                btnMsk.className = 'py-2.5 px-3 text-sm font-medium rounded-xl luxury-btn-dark text-cream transition';
+                btnSpb.className = 'py-2.5 px-3 text-sm font-medium rounded-xl text-forest hover:bg-cream-card/70 transition';
+            } else {
+                btnSpb.className = 'py-2.5 px-3 text-sm font-medium rounded-xl luxury-btn-dark text-cream transition';
+                btnMsk.className = 'py-2.5 px-3 text-sm font-medium rounded-xl text-forest hover:bg-cream-card/70 transition';
+            }
+            updateSimulation(false);
+        }
+
+        function handleGuestsInput(val) {
+            state.guests = parseInt(val, 10);
+            document.getElementById('guests-display').textContent = `${state.guests} чел.`;
+            updateSimulation(false);
+        }
+
+        function setBudgetPreset(amount, suggestedTier) {
+            state.targetBudget = amount;
+            document.querySelectorAll('.budget-btn').forEach(btn => {
+                if (parseInt(btn.dataset.budget, 10) === amount) {
+                    btn.className = 'budget-btn py-2.5 px-2 text-xs sm:text-sm rounded-full luxury-btn-dark text-cream font-medium transition';
+                } else {
+                    btn.className = 'budget-btn py-2.5 px-2 text-xs sm:text-sm rounded-full luxury-ivory-tile text-forest hover:bg-cream transition';
+                }
+            });
+            setTier(suggestedTier);
+        }
+
+        function setTier(tier) {
+            state.tier = tier;
+            ['econom', 'optimum', 'premium'].forEach(t => {
+                const el = document.getElementById(`tier-${t}`);
+                if (t === tier) {
+                    el.className = 'tier-tab px-5 py-2 text-xs sm:text-sm rounded-full luxury-btn-dark text-cream font-medium transition';
+                } else {
+                    el.className = 'tier-tab px-5 py-2 text-xs sm:text-sm rounded-full text-forest hover:bg-cream-card/80 transition';
+                }
+            });
+            updateSimulation(false);
+        }
+
+        function updateSimulation(withLoader = false) {
+            state.date = document.getElementById('brief-date').value;
+            state.format = document.getElementById('brief-format').value;
+            state.style = document.getElementById('brief-style').value;
+
+            const loader = document.getElementById('sim-loader');
+            if (withLoader) {
+                loader.classList.remove('hidden');
+                setTimeout(() => {
+                    renderProposal();
+                    loader.classList.add('hidden');
+                }, 550);
+            } else {
+                renderProposal();
+            }
+        }
+
+        function renderProposal() {
+            const data = calculateProposal();
+            const dateStr = formatDateRu(state.date);
+
+            // Update Summary Header
+            document.getElementById('summary-meta').textContent = `${data.cityName} · ${state.guests} гостей · ${dateStr}`;
+            document.getElementById('total-estimate').textContent = formatRub(data.total);
+
+            const statusEl = document.getElementById('budget-status');
+            if (data.total <= state.targetBudget * 1.08) {
+                statusEl.className = 'text-xs text-emerald-800 font-medium mt-0.5';
+                statusEl.textContent = '✓ В рамках целевого бюджета пары';
+            } else {
+                statusEl.className = 'text-xs text-amber-800 font-medium mt-0.5';
+                statusEl.textContent = `Превышение целевого бюджета на ${formatRub(data.total - state.targetBudget)}`;
+            }
+
+            // Render Vendor Cards
+            const container = document.getElementById('vendors-container');
+            container.innerHTML = data.items.map(item => `
+                <article class="p-5 sm:p-6 rounded-[24px] luxury-ivory-tile hover:shadow-[0_18px_40px_-12px_rgba(17,38,30,0.14)] transition flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="space-y-1">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-[11px] uppercase tracking-wider font-semibold text-sage">${item.category}</span>
+                            <span class="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] bg-forest/10 text-forest">
+                                ✓ Свободно на ${dateStr}
+                            </span>
+                            ${item.partner ? `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] luxury-btn-dark text-cream font-medium">Партнёр</span>` : ''}
+                        </div>
+                        <h4 class="font-serif text-xl text-forest">${item.name}</h4>
+                        <p class="text-xs text-sage leading-relaxed">${item.desc}</p>
+                    </div>
+                    <div class="sm:text-right flex-shrink-0 pt-2 sm:pt-0">
+                        <div class="font-medium text-base text-forest">${formatRub(item.cost)}</div>
+                        <div class="text-[11px] text-sage">включено в смету</div>
+                    </div>
+                </article>
+            `).join('') + `
+                <div class="px-5 py-3.5 rounded-2xl luxury-well flex items-center justify-between text-xs sm:text-sm text-sage">
+                    <span>Координация, администрирование и резерв сметы (10%)</span>
+                    <span class="font-medium text-forest">${formatRub(data.agencyFee)}</span>
+                </div>
+            `;
+        }
+
+        // --- 4. DOCUMENT PREVIEW, COPY & DOWNLOAD MODAL ---
+        let currentDocPlainText = '';
+        let currentDocFilename = 'vow-ai-document.txt';
+
+        function openDocModal(docType) {
+            const modal = document.getElementById('doc-modal');
+            const titleEl = document.getElementById('modal-doc-title');
+            const bodyEl = document.getElementById('modal-doc-body');
+            const data = calculateProposal();
+            const dateStr = formatDateRu(state.date);
+
+            if (docType === 'estimate') {
+                titleEl.textContent = `Смета свадьбы — Пакет «${tierLabels[state.tier]}»`;
+                currentDocFilename = `VOW_AI_Smeta_${state.city}_${state.tier}.csv`;
+                bodyEl.innerHTML = `
+                    <div class="flex flex-wrap justify-between gap-2 pb-4 border-b border-sage-border text-xs text-sage">
+                        <div><strong>Город:</strong> ${data.cityName}</div>
+                        <div><strong>Дата:</strong> ${dateStr}</div>
+                        <div><strong>Гости:</strong> ${state.guests} чел.</div>
+                        <div><strong>Формат:</strong> ${formatLabels[state.format]}</div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b border-sage-border text-xs uppercase text-sage">
+                                    <th class="py-2.5 pr-3">Статья расходов</th>
+                                    <th class="py-2.5 px-3">Подрядчик / Площадка</th>
+                                    <th class="py-2.5 pl-3 text-right">Стоимость</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-sage-border/50 text-xs sm:text-sm">
+                                ${data.items.map(i => `
+                                    <tr>
+                                        <td class="py-3 pr-3 font-medium text-forest">${i.category}</td>
+                                        <td class="py-3 px-3 text-sage">${i.name}</td>
+                                        <td class="py-3 pl-3 text-right font-medium text-forest whitespace-nowrap">${formatRub(i.cost)}</td>
+                                    </tr>
+                                `).join('')}
+                                <tr>
+                                    <td class="py-3 pr-3 font-medium text-forest">Агентская координация</td>
+                                    <td class="py-3 px-3 text-sage">Работа продюсера и координаторов в день свадьбы (10%)</td>
+                                    <td class="py-3 pl-3 text-right font-medium text-forest whitespace-nowrap">${formatRub(data.agencyFee)}</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr class="border-t-2 border-forest bg-cream/70">
+                                    <td colspan="2" class="py-3.5 px-3 font-serif text-base text-forest">Итого по смете:</td>
+                                    <td class="py-3.5 px-3 text-right font-serif text-lg font-semibold text-forest whitespace-nowrap">${formatRub(data.total)}</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                `;
+                currentDocPlainText = `Категория;Подрядчик / Площадка;Стоимость (руб)\n` +
+                    data.items.map(i => `${i.category};${i.name};${i.cost}`).join('\n') +
+                    `\nАгентская координация (10%);Продюсирование и координация;${data.agencyFee}\nИТОГО;${data.cityName}, ${dateStr}, ${state.guests} гостей;${data.total}`;
+
+            } else if (docType === 'compare') {
+                titleEl.textContent = `Сравнительная таблица вариантов (${data.cityName})`;
+                currentDocFilename = `VOW_AI_Sravnenie_${state.city}.csv`;
+                const cityData = mockDatabase[state.city];
+                const g = state.guests;
+
+                const calcTotalFor = (t) => {
+                    const d = cityData[t];
+                    const sub = d.venue.base + (d.catering.base + d.catering.perGuest * g) + d.host.base + d.photo.base + (d.decor.base + d.decor.perGuest * g);
+                    return Math.round(sub * 1.1);
+                };
+
+                bodyEl.innerHTML = `
+                    <p class="text-xs text-sage">Сводное сравнение трёх комплектаций под запрос пары (${state.guests} гостей, ${dateStr}):</p>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                            <thead>
+                                <tr class="border-b border-forest text-xs uppercase text-sage bg-cream/70">
+                                    <th class="p-3">Критерий</th>
+                                    <th class="p-3">Эконом</th>
+                                    <th class="p-3 text-forest font-semibold">Оптимум</th>
+                                    <th class="p-3">Премиум</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-sage-border/60">
+                                <tr>
+                                    <td class="p-3 font-medium">Площадка</td>
+                                    <td class="p-3 text-sage">${cityData.econom.venue.name}</td>
+                                    <td class="p-3 font-medium">${cityData.optimum.venue.name}</td>
+                                    <td class="p-3 text-sage">${cityData.premium.venue.name}</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">Статус даты</td>
+                                    <td class="p-3 text-emerald-800">Свободно</td>
+                                    <td class="p-3 text-emerald-800 font-medium">Свободно</td>
+                                    <td class="p-3 text-emerald-800">Свободно</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">Кейтеринг / чел.</td>
+                                    <td class="p-3 text-sage">${formatRub(cityData.econom.catering.perGuest)}</td>
+                                    <td class="p-3 font-medium">${formatRub(cityData.optimum.catering.perGuest)}</td>
+                                    <td class="p-3 text-sage">${formatRub(cityData.premium.catering.perGuest)}</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">Ведущий</td>
+                                    <td class="p-3 text-sage">${cityData.econom.host.name}</td>
+                                    <td class="p-3 font-medium">${cityData.optimum.host.name}</td>
+                                    <td class="p-3 text-sage">${cityData.premium.host.name}</td>
+                                </tr>
+                                <tr class="bg-cream/70 border-t-2 border-forest">
+                                    <td class="p-3 font-serif text-base">Итоговый бюджет</td>
+                                    <td class="p-3 font-medium whitespace-nowrap">${formatRub(calcTotalFor('econom'))}</td>
+                                    <td class="p-3 font-semibold text-forest whitespace-nowrap">${formatRub(calcTotalFor('optimum'))}</td>
+                                    <td class="p-3 font-medium whitespace-nowrap">${formatRub(calcTotalFor('premium'))}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+                currentDocPlainText = `Критерий;Эконом;Оптимум;Премиум\n` +
+                    `Площадка;${cityData.econom.venue.name};${cityData.optimum.venue.name};${cityData.premium.venue.name}\n` +
+                    `Кейтеринг на чел;${cityData.econom.catering.perGuest};${cityData.optimum.catering.perGuest};${cityData.premium.catering.perGuest}\n` +
+                    `Ведущий;${cityData.econom.host.name};${cityData.optimum.host.name};${cityData.premium.host.name}\n` +
+                    `Итоговый бюджет (руб);${calcTotalFor('econom')};${calcTotalFor('optimum')};${calcTotalFor('premium')}`;
+
+            } else if (docType === 'tz') {
+                titleEl.textContent = `Техническое задание для подрядчиков`;
+                currentDocFilename = `VOW_AI_TZ_${state.city}.txt`;
+                const venueName = data.items[0].name;
+                bodyEl.innerHTML = `
+                    <div class="p-4 rounded-2xl bg-cream/80 border border-sage-border space-y-2 text-xs sm:text-sm">
+                        <div><strong>Проект:</strong> Свадебное торжество (${data.cityName})</div>
+                        <div><strong>Дата и тайминг:</strong> ${dateStr}, сбор гостей в 15:30, завершение банкета в 23:00</div>
+                        <div><strong>Локация:</strong> ${venueName} (${formatLabels[state.format]})</div>
+                        <div><strong>Количество гостей:</strong> ${state.guests} персон + 8 человек технической команды</div>
+                        <div><strong>Стилистика и палитра:</strong> ${styleLabels[state.style]} (природные оттенки, тёплый вечерний свет)</div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-serif text-lg text-forest">Требования по зонам ответственности:</h4>
+                        <ul class="space-y-2 text-xs sm:text-sm text-sage list-disc pl-5">
+                            <li><strong>Площадка и кейтеринг:</strong> готовность welcome-зоны к 14:30, согласование тайминга выноса горячих блюд с ведущим и координатором.</li>
+                            <li><strong>Декор и флористика:</strong> монтаж зоны выездной церемонии и президиума с 09:00 до 14:00, демонтаж после 23:30.</li>
+                            <li><strong>Звук и свет:</strong> саундчек в 14:00, соблюдение регламента локации по уровню шума после 22:00.</li>
+                            <li><strong>Фото и видео:</strong> съёмка сборов пары с 11:00, обязательный блок портретов на закате в 19:30.</li>
+                        </ul>
+                    </div>
+                `;
+                currentDocPlainText = `ТЕХНИЧЕСКОЕ ЗАДАНИЕ ДЛЯ ПОДРЯДЧИКОВ (VOW.AI)\n` +
+                    `Город: ${data.cityName} | Дата: ${dateStr} | Локация: ${venueName} (${formatLabels[state.format]})\n` +
+                    `Гости: ${state.guests} чел. | Стилистика: ${styleLabels[state.style]}\n\n` +
+                    `Тайминг и требования:\n` +
+                    `1. Монтаж декора и флористики: 09:00–14:00. Демонтаж после 23:30.\n` +
+                    `2. Готовность welcome-зоны кейтеринга: 14:30. Сбор гостей: 15:30.\n` +
+                    `3. Саундчек звука и света: 14:00. Соблюдение регламента по уровню шума после 22:00.\n` +
+                    `4. Фото и видео: съёмка сборов с 11:00, закатная фотосессия в 19:30. Финал вечера: 23:00.`;
+            }
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDocModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('doc-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function showModalToast(text) {
+            const toast = document.getElementById('copy-toast');
+            toast.textContent = text;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => toast.classList.add('opacity-0'), 2600);
+        }
+
+        function copyDocText() {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = currentDocPlainText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showModalToast('✓ Текст документа скопирован в буфер обмена');
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function downloadDocFile() {
+            try {
+                const bom = '\uFEFF';
+                const blob = new Blob([bom + currentDocPlainText], { type: 'text/plain;charset=utf-8;' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = currentDocFilename;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+                showModalToast(`✓ Файл ${currentDocFilename} сохранён`);
+            } catch (err) {
+                console.error('Download failed', err);
+            }
+        }
+
+        // --- 5. AUDIENCE TABS SWITCHER ---
+        function switchAudienceTab(tab) {
+            const tabAgencies = document.getElementById('tab-agencies');
+            const tabPartners = document.getElementById('tab-partners');
+            const panelAgencies = document.getElementById('panel-agencies');
+            const panelPartners = document.getElementById('panel-partners');
+
+            if (tab === 'agencies') {
+                tabAgencies.className = 'px-6 py-3 text-xs sm:text-sm font-medium rounded-full luxury-btn-dark text-cream transition';
+                tabPartners.className = 'px-6 py-3 text-xs sm:text-sm font-medium rounded-full text-forest hover:bg-cream-card/70 transition';
+                panelAgencies.classList.remove('hidden');
+                panelPartners.classList.add('hidden');
+            } else {
+                tabPartners.className = 'px-6 py-3 text-xs sm:text-sm font-medium rounded-full luxury-btn-dark text-cream transition';
+                tabAgencies.className = 'px-6 py-3 text-xs sm:text-sm font-medium rounded-full text-forest hover:bg-cream-card/70 transition';
+                panelPartners.classList.remove('hidden');
+                panelAgencies.classList.add('hidden');
+            }
+        }
+
+        // --- 6. PRICING PRESET & FORM SUBMISSION ---
+        function presetForm(role, plan) {
+            const roleSelect = document.getElementById('form-role');
+            const planSelect = document.getElementById('form-plan');
+            if (roleSelect) roleSelect.value = role;
+            if (planSelect) planSelect.value = plan;
+        }
+
+        function selectPlanAndScroll(role, plan) {
+            presetForm(role, plan);
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function handleLeadSubmit(e) {
+            e.preventDefault();
+            document.getElementById('lead-form').classList.add('hidden');
+            document.getElementById('form-success').classList.remove('hidden');
+        }
+
+        function resetLeadForm() {
+            document.getElementById('lead-form').reset();
+            document.getElementById('form-success').classList.add('hidden');
+            document.getElementById('lead-form').classList.remove('hidden');
+        }
+
+        // --- 7. MOBILE MENU ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const burgerIcon = document.getElementById('burger-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', !isHidden);
+            burgerIcon.classList.toggle('hidden', isHidden);
+            closeIcon.classList.toggle('hidden', !isHidden);
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                burgerIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            });
+        });
+
+        // --- INITIALIZE ON LOAD ---
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProposal();
+        });
+    </script>
+</body>
+</html>
