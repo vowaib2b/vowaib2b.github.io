@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /dox/
+
+Sitemap: https://vowaib2b.github.io/sitemap.xml
