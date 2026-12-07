@@ -45,7 +45,6 @@
 <a href="/ai-podbor/" class="hover:underline underline-offset-4">AI-ассистент</a>
 <a href="/smeta-svadby/" class="hover:underline underline-offset-4">AI-подбор</a>
 <a href="/kalendar/" class="hover:underline underline-offset-4" aria-current="page">Календарь</a>
-<a href="/kak-eto-rabotaet/" class="hover:underline underline-offset-4">Как работает</a>
 <a href="/sotrudnichestvo/" class="hover:underline underline-offset-4">Сотрудничество</a>
 <a href="/#reviews" class="hover:underline underline-offset-4">Отзывы</a>
       </nav>
@@ -62,7 +61,6 @@
 <a href="/ai-podbor/" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10">AI-ассистент</a>
 <a href="/smeta-svadby/" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10">AI-подбор</a>
 <a href="/kalendar/" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10" aria-current="page">Календарь</a>
-<a href="/kak-eto-rabotaet/" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10">Как работает</a>
 <a href="/sotrudnichestvo/" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10">Сотрудничество</a>
 <a href="/#reviews" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10">Отзывы</a>
 <a href="/kontakty/" class="mobile-link block px-4 py-3 rounded-xl hover:bg-cream/10">Контакты</a>
@@ -71,7 +69,6 @@
 <a href="/ai-podbor/" class="hover:underline underline-offset-4">AI-ассистент</a>
 <a href="/smeta-svadby/" class="hover:underline underline-offset-4">AI-подбор</a>
 <a href="/kalendar/" class="hover:underline underline-offset-4" aria-current="page">Календарь</a>
-<a href="/kak-eto-rabotaet/" class="hover:underline underline-offset-4">Как работает</a>
 <a href="/sotrudnichestvo/" class="hover:underline underline-offset-4">Сотрудничество</a>
 <a href="/#reviews" class="hover:underline underline-offset-4">Отзывы</a> <a href="/kontakty/">Контакты</a></nav></noscript>
   </div>
@@ -86,11 +83,11 @@
       <label>Категория<select id="calendar-category"><option value="all">Все категории</option><option value="venue">Площадки</option><option value="catering">Кейтеринг</option><option value="host">Ведущие</option><option value="photo">Фото и видео</option><option value="decor">Декор и флористика</option></select></label>
       <label>Подрядчик<select id="calendar-vendor"><option value="all">Все подрядчики</option></select></label>
     </div>
-    <div class="calendar-toolbar"><div class="calendar-period"><button id="calendar-prev" type="button" class="calendar-arrow" aria-label="Предыдущий период">←</button><h2 id="calendar-period" class="font-serif text-xl" aria-live="polite"></h2><button id="calendar-next" type="button" class="calendar-arrow" aria-label="Следующий период">→</button><button id="calendar-today" type="button" class="calendar-today">Сегодня</button></div><div class="calendar-view" role="group" aria-label="Период календаря"><button type="button" data-calendar-view="week" aria-pressed="false">Неделя</button><button type="button" data-calendar-view="month" aria-pressed="true">Месяц</button></div></div>
+    <div class="calendar-toolbar"><div class="calendar-period"><button id="calendar-prev" type="button" class="calendar-arrow" aria-label="Предыдущий период"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4m6-6-6 6 6 6"></path></svg></button><h2 id="calendar-period" class="font-serif text-xl" aria-live="polite"></h2><button id="calendar-next" type="button" class="calendar-arrow" aria-label="Следующий период"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></button><button id="calendar-today" type="button" class="calendar-today">Сегодня</button></div><div class="calendar-view" role="group" aria-label="Период календаря"><button type="button" data-calendar-view="week" aria-pressed="false">Неделя</button><button type="button" data-calendar-view="month" aria-pressed="true">Месяц</button></div></div>
     <div class="calendar-summary"><div class="calendar-legend"><span><i class="calendar-key free" aria-hidden="true">✓</i> Свободно</span><span><i class="calendar-key booked" aria-hidden="true">—</i> Забронировано</span></div><label class="calendar-free-filter"><input id="calendar-free-only" type="checkbox"> Только свободные</label></div>
     <div class="calendar-layout">
       <div id="calendar-scroll" class="calendar-month-wrap"><table id="contractor-calendar" class="month-calendar"><caption class="sr-only">Календарь занятости: в каждом дне свободные и забронированные подрядчики</caption><thead><tr><th scope="col">Пн</th><th scope="col">Вт</th><th scope="col">Ср</th><th scope="col">Чт</th><th scope="col">Пт</th><th scope="col">Сб</th><th scope="col">Вс</th></tr></thead><tbody id="calendar-table-body"></tbody></table></div>
-      <aside id="calendar-selection" class="calendar-agenda" aria-labelledby="calendar-selection-title"><h2 id="calendar-selection-title" class="font-serif text-2xl"></h2><p id="calendar-counts" role="status" class="text-xs text-sage mt-2 mb-5"></p><p id="calendar-selection-detail" class="text-xs text-sage mb-4" role="status"></p><div id="calendar-day-list" class="calendar-day-list"></div><p id="calendar-empty" class="text-sm text-sage py-5" hidden>Нет подходящих подрядчиков. Измените фильтры.</p><a id="calendar-match" href="/ai-podbor/" class="inline-flex luxury-btn-dark text-cream rounded-full px-5 py-3 text-xs mt-5">Подобрать команду на дату ↗</a></aside>
+      <aside id="calendar-selection" class="calendar-agenda" aria-labelledby="calendar-selection-title"><h2 id="calendar-selection-title" class="font-serif text-2xl"></h2><p id="calendar-counts" role="status" class="text-xs text-sage mt-2 mb-5"></p><p id="calendar-selection-detail" class="text-xs text-sage mb-4" role="status"></p><div id="calendar-day-list" class="calendar-day-list"></div><p id="calendar-empty" class="text-sm text-sage py-5" hidden>Нет подходящих подрядчиков. Измените фильтры.</p><a id="calendar-match" href="/ai-podbor/" class="inline-flex luxury-btn-dark text-cream rounded-full px-5 py-3 text-xs mt-5">Подобрать команду на дату <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"></path></svg></a></aside>
     </div>
   </div>
   <noscript><p class="text-sm text-sage mt-6">Для просмотра расписания включите JavaScript или <a class="underline" href="/kontakty/">свяжитесь с командой</a>.</p></noscript>
@@ -111,7 +108,6 @@
       <a href="/ai-podbor/" class="hover:underline underline-offset-4">AI-ассистент</a>
 <a href="/smeta-svadby/" class="hover:underline underline-offset-4">AI-подбор</a>
 <a href="/kalendar/" class="hover:underline underline-offset-4" aria-current="page">Календарь</a>
-<a href="/kak-eto-rabotaet/" class="hover:underline underline-offset-4">Как работает</a>
 <a href="/sotrudnichestvo/" class="hover:underline underline-offset-4">Сотрудничество</a>
 <a href="/kontakty/" class="hover:underline underline-offset-4">Контакты</a>
     </nav>

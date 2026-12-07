@@ -187,7 +187,7 @@ function finishBrief() {
 }
 
 function addCalendarChoice() {
-    const link=document.createElement('a'); link.className='chat-choice'; link.textContent='Календарь ↗';
+    const link=document.createElement('a'); link.className='chat-choice'; link.innerHTML='Календарь '+vowIcon();
     link.href='/kalendar/?'+new URLSearchParams({city:chatState.city,date:chatState.date||calendarToday()});
     choices.append(link);
 }
