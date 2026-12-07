@@ -139,18 +139,12 @@
                 linear-gradient(145deg, #214538 0%, #1B3A2F 48%, #11261E 100%);
         }
 
-        /* Keep the sticky header readable before and without backdrop-filter support. */
+        /* An opaque surface keeps navigation readable over every section on scroll. */
         .site-header {
             background-color: #1B3A2F;
             background-image: linear-gradient(110deg, #214538 0%, #1B3A2F 55%, #132A22 100%);
-        }
-        @supports ((-webkit-backdrop-filter: blur(12px)) or (backdrop-filter: blur(12px))) {
-            .site-header {
-                background-image: linear-gradient(110deg, rgba(33, 69, 56, 0.96) 0%, rgba(27, 58, 47, 0.96) 55%, rgba(19, 42, 34, 0.96) 100%);
-                background-color: transparent;
-                -webkit-backdrop-filter: blur(12px);
-                backdrop-filter: blur(12px);
-            }
+            color: #F4F1EA;
+            isolation: isolate;
         }
 
         /* Explicit blur values work with the Tailwind version used by this page. */
